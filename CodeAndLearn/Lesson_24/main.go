@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 // 1. A nil map
 // 2. A empty map
 // 3. Writing to a map
@@ -21,18 +19,18 @@ func main() {
 	// nameAge := make(map[string]int)
 
 	// Literal variable declaration
-	var nameAge map[string]int = map[string]int{}
-	fmt.Println(len(nameAge))
+	// var nameAge map[string]int = map[string]int{}
+	// fmt.Println(len(nameAge))
 
 	// Writing to a map
-	nameAge["foo"] = 25
-	nameAge["bar"] = 30
-	nameAge["foo-bar"] = 45
+	// nameAge["foo"] = 25
+	// nameAge["bar"] = 30
+	// nameAge["foo-bar"] = 45
 
 	// Reading from a map
-	fmt.Println(nameAge["foo"])
-	fmt.Println(nameAge["bar"])
-	fmt.Println(nameAge["foo-bar"])
+	// fmt.Println(nameAge["foo"])
+	// fmt.Println(nameAge["bar"])
+	// fmt.Println(nameAge["foo-bar"])
 
 	// comma ok idiom
 	// nameGrade := map[string]int{
