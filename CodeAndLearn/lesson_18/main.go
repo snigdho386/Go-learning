@@ -1,5 +1,9 @@
 package main
 
+import (
+	"fmt"
+)
+
 func main() {
 
 	// Nil slice
@@ -43,5 +47,30 @@ func main() {
 	// a = append(a, b...)
 
 	// fmt.Println(a)
+
+	// Rippling effect of creating slice from another slice
+
+	// a := []int{10, 30, 5, 4, 2}
+
+	// fmt.Println(a)
+
+	// slice1 := a[:2]
+	// slice2 := a[:3]
+
+	// slice2[2] = 99
+
+	// fmt.Println(slice1, a)
+
+	// mp := map[string]int{
+	// 	"Foobar": 2,
+	// }
+
+	var mp map[string]int
+
+	fmt.Println(mp == nil)
+
+	mp = map[string]int{}
+
+	fmt.Println(mp == nil)
 
 }
